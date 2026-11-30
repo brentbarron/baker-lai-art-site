@@ -7,6 +7,14 @@
 
 window.GALLERY_DATA = [
   {
+    "src": "images/the-space-within.jpg",
+    "title": "The Space Within",
+    "medium": "Mixed Media",
+    "year": "2026",
+    "category": "Abstract",
+    "notes": "available for purchase"
+  },
+  {
     "src": "images/grace-in-motion-power-in-every-strike.jpg",
     "title": "Grace in motion\u2026power in every strike",
     "medium": "Acrylic",
@@ -42,6 +50,14 @@ window.GALLERY_DATA = [
     "src": "images/look-closer.jpg",
     "title": "Look Closer",
     "medium": "Mixed Media",
+    "year": "2026",
+    "category": "Face Art",
+    "notes": "available for purchase"
+  },
+  {
+    "src": "images/intimacy-of-knowing.jpg",
+    "title": "Intimacy of Knowing",
+    "medium": "Acrylic",
     "year": "2026",
     "category": "Face Art",
     "notes": "available for purchase"
