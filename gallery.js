@@ -134,12 +134,11 @@ window.GALLERY_DATA = [
     "notes": "available for purchase"
   },
   {
-    "src": "images/dreaming-in-colour.jpg",
-    "title": "Dreaming in colour",
+    "src": "images/dreaming-in-colour-sold.jpg",
+    "title": "Dreaming in colour (Sold)",
     "medium": "Mixed Media",
     "year": "2026",
-    "category": "Face Art",
-    "notes": "available for purchase"
+    "category": "Face Art"
   },
   {
     "src": "images/im-queer-bitch.jpg",
